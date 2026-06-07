@@ -67,8 +67,10 @@ export default function AboutSection() {
         >
           {/* Left Content */}
           <motion.div variants={itemVariants} className="flex flex-col gap-6">
-            <p className="text-lg text-foreground/80 leading-relaxed">
-              Dubey & Dubey Co. is a professionally managed consultancy firm dedicated to providing expert tax, compliance, and business advisory services. With over 15 years of experience, we've helped thousands of individuals and businesses navigate India's complex regulatory landscape.
+            <p className="text-lg text-foreground/80 leading-relaxed text-justify">
+              With a dedicated team of 10+ professionals and over 10 years of industry experience, we are committed to delivering excellence, reliability, and premium service to every client. Our expertise, attention to detail, and customer-focused approach enable us to handle projects of all sizes with professionalism and precision.
+              Over the years, we have successfully managed numerous projects, building long-term relationships through quality work, transparency, and trust. Our experienced team works collaboratively to ensure every project is executed seamlessly and exceeds expectations.
+              <p className="text-sm text-foreground/70 mt-2 whitespace-nowrap"><strong>10+ Team Members | 10+ Years of Experience | Trusted by Clients | Quality-Driven Service</strong></p>
             </p>
 
             <div className="bg-primary/5 rounded-lg p-6 border-l-4 border-accent">
@@ -156,8 +158,10 @@ export default function AboutSection() {
                 Viraj Dubey
               </h4>
               <p className="text-accent font-semibold text-center mb-4">Founder & CEO</p>
-              <p className="text-foreground/80 text-center leading-relaxed">
-                Visionary leader with deep expertise in tax strategy, regulatory compliance, and business transformation. Viraj brings 4+ years of industry experience and a passion for simplifying complex compliance processes.
+              <p className="text-foreground/80 text-center leading-relaxed text-justify">
+                Viraj Dubey is a CA Finalist from the Institute of Chartered Accountants of India and has completed the CS Executive Programme of the Institute of Company Secretaries of India. He specializes in Taxation, Compliance, Corporate Laws, and Business Advisory Services.
+                With extensive practical exposure in direct and indirect taxation, regulatory compliance, business registrations, and corporate advisory matters, Viraj assists individuals, professionals, startups, and businesses in navigating complex legal and financial requirements with confidence.
+                His approach is built on professionalism, precision, and a commitment to delivering effective solutions that support compliance, business growth, and long-term success.
               </p>
             </motion.div>
 
@@ -174,8 +178,10 @@ export default function AboutSection() {
                 Shreya Dubey
               </h4>
               <p className="text-accent font-semibold text-center mb-4">Co-Founder & COO</p>
-              <p className="text-foreground/80 text-center leading-relaxed">
-                Client-focused operations specialist with expertise in relationship management and seamless service delivery. Shreya ensures every client receives personalized attention and exceptional support.
+              <p className="text-foreground/80 text-center leading-relaxed text-justify">
+                Shreya Dubey is a CA Finalist and Bachelor of Commerce (B.Com.) graduate with expertise in Taxation, Compliance, Business Operations, and Client Relationship Management. She brings strong academic knowledge and practical experience in assisting businesses, professionals, and individuals with their financial and compliance requirements.
+                With a detail-oriented and client-focused approach, Shreya is involved in managing compliance processes, documentation, operational coordination, and client engagement. Her commitment to accuracy, professionalism, and timely execution helps ensure high-quality service delivery.
+                Passionate about continuous learning and professional excellence, she is dedicated to helping clients navigate complex business and compliance matters with confidence and clarity.
               </p>
             </motion.div>
           </motion.div>

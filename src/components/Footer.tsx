@@ -63,10 +63,11 @@ export default function Footer() {
           {/* Brand */}
           <motion.div variants={itemVariants}>
             <div className="flex items-center gap-2 mb-4">
-              <div className="w-10 h-10 bg-accent rounded-lg flex items-center justify-center text-primary font-bold text-lg">
-                D&D
-              </div>
-              <span className="text-xl font-bold">Dubey & Dubey</span>
+              <img
+                src="/images/d-d-logo.jpeg"
+                alt="Dubey & Dubey Logo"
+                className="h-10 w-auto object-contain rounded-full"
+              />
             </div>
             <p className="text-white/70 leading-relaxed">
               Empowering businesses with expert tax, compliance, and advisory solutions.
